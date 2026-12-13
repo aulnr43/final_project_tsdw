@@ -52,7 +52,7 @@ File `hotels.csv` digunakan sebagai data acuan. Pemeriksaan terhadap gabungan `H
 
 **Sumber data:**
 
-[Dataset Hotel Bookings Demand – GitHub](https://github.com/neni1705/FinalProject_DataWrangling-DS-ITS/tree/488de37a5a559275194d62baa48812ce69d2307c/Dataset)
+[Dataset Hotel Bookings Demand – GitHub]([https://github.com/neni1705/FinalProject_DataWrangling-DS-ITS/tree/488de37a5a559275194d62baa48812ce69d2307c/Dataset](https://github.com/neni1705/FinalProject_DataWrangling-DS-ITS/tree/488de37a5a559275194d62baa48812ce69d2307c/Dataset/Hotel%20dataset))
 
 ## 4. Metodologi
 

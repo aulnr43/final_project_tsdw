@@ -3,7 +3,7 @@
 **Mata Kuliah:** Teknik Sampling dan Data Wrangling  
 **Program Studi:** S1 Sains Data  
 **Repositori GitHub:** [https://github.com/aulnr43/final_project_tsdw](https://github.com/aulnr43/final_project_tsdw)  
-**Kaggle Notebook:** [Tautan Kaggle Notebook Publik — isi setelah publish]
+**Kaggle Notebook:** [https://www.kaggle.com/code/auliasada/hotel-bookings-data-wrangling](https://www.kaggle.com/code/auliasada/hotel-bookings-data-wrangling)
 
 **Anggota Kelompok:**
 1. **Hilmiya Nailatul Izzah** — NRP `5052251007`

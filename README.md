@@ -329,6 +329,3 @@ Hasil validasi menunjukkan 10 dari 10 pemeriksaan otomatis berstatus PASS. Indik
 Analisis eksploratif juga menunjukkan pola pembatalan berdasarkan jarak pemesanan, perbedaan pola jumlah pesanan dan tarif bulanan, serta tingginya tingkat pembatalan pada kategori deposit Non Refund. Seluruh hasil tersebut disertai dokumentasi keputusan preprocessing dan analisis sensitivitas agar proses pengolahan data dapat ditelusuri kembali.
 
 ---
-
-**Repository:** [https://github.com/aulnr43/final_project_tsdw](https://github.com/aulnr43/final_project_tsdw)  
-**Kaggle Notebook:** [https://www.kaggle.com/code/auliasada/hotel-bookings-data-wrangling](https://www.kaggle.com/code/auliasada/hotel-bookings-data-wrangling)
